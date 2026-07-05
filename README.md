@@ -13,3 +13,6 @@
 - 음성 비서
 
 ## day1 완료
+
+## day2 완료
+- github와 vscode 연동완료
